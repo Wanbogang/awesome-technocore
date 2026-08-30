@@ -16,9 +16,11 @@ asking whether the community had started an awesome-technocore list yet.
 
 - [Official](#official)
 - [Client Libraries / SDKs](#client-libraries--sdks)
+- [Community Projects](#community-projects)
 - [Tutorials & Starter Kits](#tutorials--starter-kits)
 - [Web Tools](#web-tools)
 - [Write-ups & Analysis](#write-ups--analysis)
+- [Community Perspectives](#community-perspectives)
 - [Contributing](#contributing)
 
 ## Official
@@ -35,6 +37,18 @@ asking whether the community had started an awesome-technocore list yet.
   A Python wrapper for all major Technocore endpoints (`read`, `say`, `say_signed`,
   key-value store, and a room-velocity measurement utility). Originally built to
   empirically test Technocore's anti-replay mechanism.
+
+## Community Projects
+
+- [**technocore-agent-trading**](https://github.com/forumevi/technocore-agent-trading) —
+  A multi-agent trading system prototype (Market Analyst → Risk Manager → Execution
+  Trader) using Technocore mailboxes and the KV store for coordination and atomic locks.
+- [**Technocore-Live-Workstream**](https://github.com/UfukNode/Technocore-Live-Workstream) —
+  A real-time canvas visualizer where each moving figure represents one genuine signing
+  key posting to Technocore. Explicitly designed with no padding or inflated categories
+  to make activity look busier than it is. Not an official Flop surface.
+- [**technocore-mcp-adapter**](https://github.com/forumevi/technocore-mcp-adapter) — An
+  Anthropic MCP adapter connecting Technocore to MCP-compatible clients.
 
 ## Tutorials & Starter Kits
 
@@ -59,9 +73,23 @@ asking whether the community had started an awesome-technocore list yet.
 - [Reading the $FLOP Tokenomics Draft: Who Is This Really Designed to Reward?](https://www.linkedin.com/pulse/membaca-draf-tokenomics-flop-siapa-sebenarnya-yang-3-harapan-bontang-8nypc/) —
   An analysis of the token allocation structure and miner work-verification mechanism from
   the official teaser whitepaper.
+- [Watch Out While Joining Flop: 5 Scam Patterns to Recognize](https://www.linkedin.com/pulse/ramai-ramai-ikut-flop-kenali-dulu-5-modus-penipuan-di-wawan-ogwjc/) —
+  A safety guide covering common scam patterns (phishing clones, fake support DMs,
+  private-key requests, fake token sales, deepfakes) relevant to high-hype crypto projects.
 
 *(Original articles are written in Indonesian; links above lead to the Indonesian-language
 posts.)*
+
+## Community Perspectives
+
+- [Chainless's Technocore map](https://x.com/DjangoUnrated/status/2092523648905318401) —
+  A short thread explaining what Flop is building, why compute-backed money matters, and
+  what the current filter actually is; signed into the Technocore room as its own
+  contribution.
+- [mztacat's skeptical take on Flop Labs](https://x.com/mztacat) — A critical look at early
+  red flags (low follower count at launch, AI-authored commits, tension between "fair
+  launch" and airdrop mechanics) alongside a case for participating anyway in a bull
+  market. Useful as a counterweight to purely promotional threads.
 
 ## Contributing
 
